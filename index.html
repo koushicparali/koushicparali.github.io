@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of KOUSHIC A — Cybersecurity Student, Linux & Networking Enthusiast, and Aspiring Penetration Tester." />
+  <title>KOUSHIC A | Cybersecurity Portfolio</title>
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle Grid Background Overlay + Cursor Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grid-glow" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="KOUSHIC A Home">
+        <span class="prompt-user">koushic@sec</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-symbol">$</span><span class="cursor-blink" aria-hidden="true">_</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link"><span class="nav-num">01.</span> About</a></li>
+          <li><a href="#skills" class="nav-link"><span class="nav-num">02.</span> Skills</a></li>
+          <li><a href="#projects" class="nav-link"><span class="nav-num">03.</span> Projects</a></li>
+          <li><a href="#education" class="nav-link"><span class="nav-num">04.</span> Education</a></li>
+          <li><a href="#certifications" class="nav-link"><span class="nav-num">05.</span> Certifications</a></li>
+          <li><a href="#contact" class="nav-link"><span class="nav-num">06.</span> Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-dot"></span>
+            <span>./init_portfolio.sh --ready</span>
+          </div>
+
+          <h1 class="hero-title">KOUSHIC A</h1>
+
+          <div class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">&gt;</span>
+            <span id="typing-text" class="typing-text" data-text="Cybersecurity Enthusiast | Linux & Networking | Python Developer">Cybersecurity Enthusiast | Linux &amp; Networking | Python Developer</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-bio">
+            Computer Science student focused on offensive security, system administration, and building practical software tools. Passionate about Linux internals, network security, and solving real-world technical problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get In Touch</span>
+            </a>
+            <a href="cv.html" class="btn btn-outline">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+              <span>View / Download CV</span>
+            </a>
+
+            <div class="hero-socials">
+              <a
+                href="https://github.com/koushicparali"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-btn"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/koushic-a-2837aa366/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-btn"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Focus Areas Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 // ABOUT</span>
+          <h2 class="section-title">About &amp; Focus Areas</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card">
+            <h3 class="about-subtitle">Hands-On Technical Foundations</h3>
+            <p>
+              I am an undergraduate Computer Science student specializing in cybersecurity, driven by curiosity and a commitment to continuous learning. Starting with my early coding foundation through the WhiteHat Jr course in 2023, I have consistently built on my interest in how systems operate—and how they can be secured or exploited.
+            </p>
+            <p>
+              My day-to-day work revolves around Linux environments, network diagnostics, shell automation, and Python scripting. By combining system troubleshooting with security fundamentals, I aim to build practical tools and grow into offensive security and penetration testing.
+            </p>
+
+            <div class="focus-pillars">
+              <div class="pillar">
+                <span class="pillar-icon" aria-hidden="true">&#9656;</span>
+                <div>
+                  <strong>Linux Environments</strong>
+                  <span>CLI administration, process control, and shell scripting</span>
+                </div>
+              </div>
+              <div class="pillar">
+                <span class="pillar-icon" aria-hidden="true">&#9656;</span>
+                <div>
+                  <strong>Security Fundamentals</strong>
+                  <span>Network protocols, vulnerability concepts, and testing basics</span>
+                </div>
+              </div>
+              <div class="pillar">
+                <span class="pillar-icon" aria-hidden="true">&#9656;</span>
+                <div>
+                  <strong>System Troubleshooting &amp; Learning</strong>
+                  <span>Root-cause analysis across Linux &amp; Windows hosts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Terminal-style Personal Details & System Info Card -->
+          <div class="terminal-card" aria-label="Personal Details and System Information">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">System Info — Personal Details</span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-cmd">
+                <span class="prompt-user">koushic@sec</span>:<span class="prompt-path">~</span>$ cat profile.json
+              </div>
+              <dl class="sysinfo-list">
+                <div class="sysinfo-row">
+                  <dt>Name</dt>
+                  <dd>KOUSHIC A</dd>
+                </div>
+                <div class="sysinfo-row">
+                  <dt>Location</dt>
+                  <dd>Palakkad, Kerala | Coimbatore, TN</dd>
+                </div>
+                <div class="sysinfo-row">
+                  <dt>Role</dt>
+                  <dd>Cybersecurity Internship Seeker</dd>
+                </div>
+                <div class="sysinfo-row">
+                  <dt>Institution</dt>
+                  <dd>Rathinam College of Arts &amp; Science</dd>
+                </div>
+                <div class="sysinfo-row">
+                  <dt>OS</dt>
+                  <dd>Linux &amp; Windows</dd>
+                </div>
+                <div class="sysinfo-row">
+                  <dt>Languages</dt>
+                  <dd>English, Malayalam, Tamil</dd>
+                </div>
+                <div class="sysinfo-row">
+                  <dt>Status</dt>
+                  <dd class="status-open">
+                    <span class="status-dot-sm"></span>
+                    Open to Opportunities
+                  </dd>
+                </div>
+              </dl>
+              <div class="terminal-footer-line">
+                <span class="prompt-user">koushic@sec</span>:<span class="prompt-path">~</span>$ <span class="cursor-blink">_</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // CAPABILITIES</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+
+        <!-- Interactive Skill Filter Controls -->
+        <div class="skill-filters" role="tablist" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security &amp; Networking</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming &amp; Databases</button>
+          <button type="button" class="filter-btn" data-filter="os" role="tab" aria-selected="false">Operating Systems &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Category 1: Security & Networking -->
+          <article class="skill-card card" data-category="security">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3>Security &amp; Networking</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Computer Networking</li>
+              <li class="skill-tag">Penetration Testing Fundamentals</li>
+              <li class="skill-tag">System Troubleshooting</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Programming & Databases -->
+          <article class="skill-card card" data-category="programming">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Programming &amp; Databases</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">Shell Scripting (Bash)</li>
+              <li class="skill-tag">DBMS</li>
+              <li class="skill-tag">CSS</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Operating Systems & Tools -->
+          <article class="skill-card card" data-category="os">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <h3>Operating Systems &amp; Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Linux (Administration &amp; CLI)</li>
+              <li class="skill-tag">Windows</li>
+              <li class="skill-tag">Git &amp; GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 // WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project: BuildFlow -->
+          <article class="project-card card">
+            <div class="project-top">
+              <span class="project-folder" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </span>
+              <a
+                href="https://github.com/koushicparali/Buildflow"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-ext-link"
+                aria-label="BuildFlow on GitHub"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">BuildFlow &mdash; Industrial Training Project</h3>
+            <p class="project-desc">
+              Served as Team Lead for planning, task delegation, milestone tracking, and collaborative development workflows—coordinating technical implementation and version control across team members.
+            </p>
+            <div class="project-tags">
+              <span class="badge">Team Lead</span>
+              <span class="badge">Collaboration</span>
+              <span class="badge">Workflow</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/koushicparali/Buildflow" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                View on GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-cta">
+          <a href="https://github.com/koushicparali" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <span>View More on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section (Timeline) -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 // BACKGROUND</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <span class="timeline-badge">Ongoing</span>
+              <h3>B.Sc. in Computer Science with Cyber Security</h3>
+              <p class="timeline-institution">Rathinam College of Arts and Science, Coimbatore</p>
+              <p class="timeline-detail">Undergraduate degree in Computer Science specializing in Cyber Security.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <span class="timeline-badge">Completed 2025</span>
+              <h3>Senior Secondary (CBSE Class XII)</h3>
+              <p class="timeline-institution">St. Raphael's Cathedral School, Palakkad</p>
+              <p class="timeline-detail">Senior Secondary Education under CBSE curriculum (Completed 2025).</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content card">
+              <span class="timeline-badge">Completed 2023</span>
+              <h3>Secondary School (CBSE Class X)</h3>
+              <p class="timeline-institution">Bharathamatha CMI Public School, Palakkad</p>
+              <p class="timeline-detail">Secondary Education under CBSE curriculum (Completed 2023).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Courses Section -->
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 // CREDENTIALS</span>
+          <h2 class="section-title">Certifications &amp; Courses</h2>
+        </div>
+
+        <div class="certifications-grid">
+          <article class="cert-card card">
+            <div class="cert-header">
+              <span class="cert-badge">2025 &ndash; Ongoing</span>
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </span>
+            </div>
+            <h3>Certified Penetration Tester (CPT)</h3>
+            <p class="cert-provider">RedTeam Hacker Academy, Thrissur</p>
+            <p class="cert-desc">
+              Hands-on penetration testing training covering offensive security methodologies, vulnerability assessment, and exploitation fundamentals.
+            </p>
+          </article>
+
+          <article class="cert-card card">
+            <div class="cert-header">
+              <span class="cert-badge">Completed 2024</span>
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+            </div>
+            <h3>CompTIA System Troubleshooting</h3>
+            <p class="cert-provider">IPCS, Palakkad</p>
+            <p class="cert-desc">
+              Foundational IT infrastructure, OS installation (Windows/Linux), hardware/software diagnostics, and driver/network troubleshooting completed in 2024.
+            </p>
+          </article>
+
+          <article class="cert-card card">
+            <div class="cert-header">
+              <span class="cert-badge">Completed 2023</span>
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3>Coding &amp; Game Development Course</h3>
+            <p class="cert-provider">WhiteHat Jr</p>
+            <p class="cert-desc">
+              Completed structured coding and problem-solving coursework in 2023, reflecting an early interest in technology and continuous self-driven learning.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 // CONNECT</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3>Let's Collaborate</h3>
+            <p>
+              Whether you have an internship opportunity, a security project, or want to discuss Linux, networking, and Python tooling, feel free to reach out.
+            </p>
+
+            <div class="contact-meta">
+              <p><strong>Name:</strong> KOUSHIC A</p>
+              <p><strong>Location:</strong> Palakkad, Kerala | Coimbatore, Tamil Nadu</p>
+              <p><strong>Email:</strong> <a href="mailto:koushicparali07@gmail.com">koushicparali07@gmail.com</a></p>
+              <p><strong>Phone:</strong> <a href="tel:+918848490699">8848490699</a></p>
+              <p><strong>Languages:</strong> English | Malayalam | Tamil</p>
+            </div>
+
+            <div class="contact-socials">
+              <a href="cv.html" class="social-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+                <span>View CV</span>
+              </a>
+              <a
+                href="https://github.com/koushicparali"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/koushic-a-2837aa366/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form card" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" required />
+              <span class="error-msg" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+              <span class="error-msg" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship / Collaboration / Inquiry" required />
+              <span class="error-msg" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <span class="error-msg" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 KOUSHIC A. Built with security in mind.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast-icon" aria-hidden="true">&#10003;</span>
+    <span class="toast-message" id="toast-message">Message received! Thank you for reaching out.</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

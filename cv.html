@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KOUSHIC A — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #4b5563;
+      --border: #111827;
+      --rule: #d1d5db;
+      --accent: #0f766e;
+      --bg: #f3f4f6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 32px 16px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+      background: #ffffff;
+      color: var(--ink);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .toolbar-btn:hover {
+      background: #f9fafb;
+      border-color: #9ca3af;
+    }
+
+    .toolbar-btn--primary {
+      background: #0a0e17;
+      color: #00f5d4;
+      border-color: #0a0e17;
+    }
+
+    .toolbar-btn--primary:hover {
+      background: #111827;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 44px 48px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border-radius: 4px;
+    }
+
+    .cv-header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    .cv-header h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
+    .cv-contact {
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .cv-contact a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .cv-contact a:hover {
+      text-decoration: underline;
+    }
+
+    .cv-section {
+      margin-bottom: 18px;
+    }
+
+    .cv-section h2 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    .cv-section p {
+      font-size: 0.92rem;
+      color: #1f2937;
+    }
+
+    .entry {
+      margin-bottom: 10px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .entry-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .entry-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.91rem;
+    }
+
+    .skills-table td {
+      padding: 4px 0;
+      vertical-align: top;
+    }
+
+    .skills-table td:first-child {
+      width: 210px;
+      font-weight: 700;
+      padding-right: 16px;
+    }
+
+    ul.cv-list {
+      padding-left: 18px;
+      font-size: 0.91rem;
+      color: #1f2937;
+    }
+
+    ul.cv-list li {
+      margin-bottom: 5px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 28px 20px;
+      }
+
+      .skills-table,
+      .skills-table tbody,
+      .skills-table tr,
+      .skills-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .skills-table td:first-child {
+        padding-bottom: 0;
+      }
+
+      .skills-table td:last-child {
+        padding-bottom: 8px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .page {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="toolbar-btn">&larr; Back to Portfolio</a>
+    <button type="button" class="toolbar-btn toolbar-btn--primary" onclick="window.print()">
+      Download / Print PDF
+    </button>
+  </div>
+
+  <main class="page">
+    <header class="cv-header">
+      <h1>KOUSHIC A</h1>
+      <div class="cv-contact">
+        <span>Palakkad, Kerala | Coimbatore, Tamil Nadu</span>
+        <span>&bull;</span>
+        <a href="mailto:koushicparali07@gmail.com">koushicparali07@gmail.com</a>
+        <span>&bull;</span>
+        <a href="tel:+918848490699">8848490699</a>
+        <span>&bull;</span>
+        <a href="https://www.linkedin.com/in/koushic-a-2837aa366/" target="_blank" rel="noopener noreferrer">linkedin.com/in/koushic-a-2837aa366</a>
+        <span>&bull;</span>
+        <a href="https://github.com/koushicparali" target="_blank" rel="noopener noreferrer">github.com/koushicparali</a>
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <h2>Overview</h2>
+      <p>
+        Computer Science undergraduate specializing in Cyber Security with a strong natural curiosity for exploring how systems, hardware, and software work under the hood. Driven by a hands-on interest in understanding, troubleshooting, and mastering the tools and technologies I own, backed by project leadership experience (BuildFlow), certified system troubleshooting skills, and ongoing penetration testing training. Seeking an entry-level Cyber Security Internship to apply technical diagnostics, system administration, and analytical problem-solving in a practical environment.
+      </p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">B.Sc. in Computer Science with Cyber Security</span>
+          <span class="entry-meta">Ongoing</span>
+        </div>
+        <div class="entry-sub">Rathinam College of Arts and Science, Coimbatore</div>
+      </div>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Senior Secondary (CBSE Class XII)</span>
+          <span class="entry-meta">2025</span>
+        </div>
+        <div class="entry-sub">St. Raphael's Cathedral School, Palakkad</div>
+      </div>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Secondary School (CBSE Class X)</span>
+          <span class="entry-meta">2023</span>
+        </div>
+        <div class="entry-sub">Bharathamatha CMI Public School, Palakkad</div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Technical Skills</h2>
+      <table class="skills-table">
+        <tbody>
+          <tr>
+            <td>Computer Troubleshooting</td>
+            <td>OS installation (Windows/Linux), hardware/software diagnostics, system configuration, driver/network issue resolution</td>
+          </tr>
+          <tr>
+            <td>Operating Systems</td>
+            <td>Linux, Windows</td>
+          </tr>
+          <tr>
+            <td>Networking</td>
+            <td>Computer Networking Fundamentals</td>
+          </tr>
+          <tr>
+            <td>Programming &amp; Databases</td>
+            <td>Python, Database Management Systems (DBMS)</td>
+          </tr>
+          <tr>
+            <td>Web Technologies</td>
+            <td>CSS</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cv-section">
+      <h2>Soft Skills</h2>
+      <p>Team Leadership | Problem-Solving | Analytical Thinking | Team Collaboration | Adaptability | Attention to Detail</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Certification</h2>
+      <ul class="cv-list">
+        <li><strong>Certified Penetration Tester (CPT)</strong> &ndash; RedTeam Hacker Academy (2025 &ndash; Ongoing)</li>
+        <li><strong>CompTIA System Troubleshooting</strong> &ndash; Completed (2024)</li>
+        <li><strong>Coding &amp; Game Development Course</strong> &ndash; WhiteHat Jr (2023)</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">BuildFlow &mdash; Industrial Training Project</span>
+          <span class="entry-meta">Team Lead</span>
+        </div>
+        <ul class="cv-list" style="margin-top: 6px;">
+          <li>Led the project team through planning, task delegation, milestone tracking, and collaborative development workflows.</li>
+          <li>Coordinated technical implementation and version control across team members to ensure timely delivery of project modules.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Hobby</h2>
+      <ul class="cv-list">
+        <li><strong>Exploring Tech &amp; Hardware Mechanics:</strong> Hands-on interest in exploring devices and systems I own, understanding how hardware and software operate internally, and experimenting with system configurations.</li>
+        <li><strong>Languages Known:</strong> English | Malayalam | Tamil</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
