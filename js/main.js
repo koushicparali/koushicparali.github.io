@@ -236,14 +236,17 @@ function initContactForm() {
     }
 
     const senderName = fields.name.el.value.trim();
-    const payload = {
-      name: senderName,
-      email: fields.email.el.value.trim(),
-      subject: fields.subject.el.value.trim(),
-      message: fields.message.el.value.trim(),
-      _subject: `Portfolio Enquiry: ${fields.subject.el.value.trim()}`,
-      _template: 'table',
-    };
+    const senderEmail = fields.email.el.value.trim();
+    const subjectText = fields.subject.el.value.trim();
+    const messageText = fields.message.el.value.trim();
+
+    const formData = new FormData();
+    formData.append('name', senderName);
+    formData.append('email', senderEmail);
+    formData.append('subject', subjectText);
+    formData.append('message', messageText);
+    formData.append('_subject', `Portfolio Enquiry: ${subjectText}`);
+    formData.append('_template', 'table');
 
     if (submitBtn) submitBtn.disabled = true;
     if (submitBtnText) submitBtnText.textContent = 'Sending...';
@@ -252,10 +255,9 @@ function initContactForm() {
       const response = await fetch('https://formsubmit.co/ajax/koushicparali07@gmail.com', {
         method: 'POST',
         headers: {
-          'Content-Type': 'application/json',
           Accept: 'application/json',
         },
-        body: JSON.stringify(payload),
+        body: formData,
       });
 
       const data = await response.json().catch(() => ({}));
@@ -271,7 +273,12 @@ function initContactForm() {
 
       showToast(`Thanks, ${senderName}! Your message has been sent.`);
     } catch (error) {
-      showToast('Could not send message right now. Please try again.', true);
+      const mailtoSubject = encodeURIComponent(`Portfolio Enquiry: ${subjectText}`);
+      const mailtoBody = encodeURIComponent(
+        `Name: ${senderName}\nEmail: ${senderEmail}\n\n${messageText}`
+      );
+      window.location.href = `mailto:koushicparali07@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
+      showToast('Opening your email app to send the message...');
     } finally {
       if (submitBtn) submitBtn.disabled = false;
       if (submitBtnText) submitBtnText.textContent = 'Send Message';
